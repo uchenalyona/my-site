@@ -1,0 +1,95 @@
+body{
+font-family: Arial;
+margin:0;
+background:#111;
+color:white;
+transition:0.3s;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+background:#1f1f1f;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+padding:0;
+margin:0;
+background:#222;
+}
+
+nav li{
+padding:15px 25px;
+cursor:pointer;
+transition:0.3s;
+}
+
+nav li:hover{
+background:#444;
+}
+
+.section{
+display:none;
+padding:30px;
+}
+
+.active{
+display:block;
+}
+
+.clock{
+font-size:60px;
+margin-top:20px;
+}
+
+.todo-input{
+margin-bottom:20px;
+}
+
+#taskInput{
+padding:10px;
+font-size:16px;
+}
+
+button{
+padding:10px 15px;
+cursor:pointer;
+}
+
+#taskList{
+list-style:none;
+padding:0;
+}
+
+#taskList li{
+background:#333;
+margin:10px 0;
+padding:10px;
+display:flex;
+justify-content:space-between;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit, minmax(200px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+transition:0.3s;
+}
+
+.gallery img:hover{
+transform:scale(1.1);
+}
+
+.light{
+background:#f4f4f4;
+color:black;
+}
